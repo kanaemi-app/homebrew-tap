@@ -1,6 +1,6 @@
 cask "kanaemi" do
-  version "1.3.0"
-  sha256 "5dc0b1f96fb06c466d9012d1c563f242ca20e3b0f0113bf7e6aabb323ec47766"
+  version "1.3.1"
+  sha256 "43971448afcb8bab21f674d7ab647cdd8832f2b0745815ce0ba79f30d1794c6f"
 
   url "https://github.com/kanaemi-app/kanaemi/releases/download/v#{version}/Kanaemi-#{version}-macos-arm64.zip"
   name "Kanaemi"
